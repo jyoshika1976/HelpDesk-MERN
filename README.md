@@ -114,65 +114,67 @@ The application was manually tested for:
 
 ## Code0 Usage Documentation
 
-Code0 was used as an AI-assisted development tool during the development and review of the HelpDesk MERN application. It helped with code review, debugging suggestions, and improving application functionality. All suggested changes were independently reviewed and tested.
+Code0 was used as an AI-assisted code review tool during the development and review of the HelpDesk MERN application. It helped examine the backend authentication, frontend integration, and ticket management functionality. The suggestions were reviewed against the existing source code. Code0 did not automatically modify any project files.
 
-### Activity 1: Backend Authentication and Security
+### Activity 1: Backend Authentication and Security Review
 
-- **Prompt given to Code0:**
+**Prompt given to Code0:**
 
-  "Review my Express.js authentication routes. Check user registration, login functionality, bcrypt password hashing, JWT token generation, and authentication middleware. Identify errors and suggest improvements."
+"Review my Express.js authentication routes. Check user registration, login functionality, bcrypt password hashing, JWT token generation, and authentication middleware. Identify errors and suggest improvements."
 
-- **How Code0 helped:**
+**How Code0 helped:**
 
-  Code0 helped review the authentication logic, identify potential issues in registration and login, and suggest improvements to password verification and JWT authentication.
+Code0 reviewed the authentication implementation and identified possible improvements related to JWT secret handling, token expiry, password validation, login rate limiting, CORS configuration, and server error handling.
 
-- **Independent verification:**
+**Independent verification:**
 
-  Tested user registration and login using the application. Checked the registered user record in MongoDB Compass and verified that passwords were stored as hashed values.
+Reviewed the authentication routes, middleware, User model, environment configuration, and Git ignore rules. Checked the password hashing and authentication implementation.
 
-- **Outcome:**
+**Outcome:**
 
-  Improved understanding of backend authentication, password security, and user login validation.
+Identified security improvements and confirmed the existing password hashing, JWT verification, and protected ticket access implementation.
 
-### Activity 2: React Frontend and API Integration
+### Activity 2: React Frontend and API Integration Review
 
-- **Prompt given to Code0:**
+**Prompt given to Code0:**
 
-  "Review my React HelpDesk frontend. Check the login form, registration form, Axios API integration, form validation, and error handling. Suggest improvements while maintaining the existing UI design."
+"Review my HelpDesk MERN frontend. Examine the React login page, registration page, dashboard, Axios API integration, token handling, form validation, error handling, and React Router navigation. Identify bugs, security concerns, and missing functionality. Do not modify any files."
 
-- **How Code0 helped:**
+**How Code0 helped:**
 
-  Code0 suggested improvements to frontend API communication, form validation, and error handling between the React frontend and Express backend.
+Code0 identified missing React Router navigation, hardcoded API URLs, token storage risks, missing loading states, and possible improvements in frontend validation and error handling.
 
-- **Independent verification:**
+**Independent verification:**
 
-  Tested the registration and login forms in the browser and checked whether the frontend communicated correctly with the backend.
+Reviewed the React components, API configuration, authentication flow, and dashboard implementation against the findings.
 
-- **Outcome:**
+**Outcome:**
 
-  Improved understanding of React components, API integration, and frontend-backend communication.
+Identified improvements for frontend navigation, API integration, form validation, and user experience.
 
-### Activity 3: Ticket Management Functionality
+### Activity 3: Ticket Management Functionality Review
 
-- **Prompt given to Code0:**
+**Prompt given to Code0:**
 
-  "Review my HelpDesk ticket management system. Check ticket creation, editing, deletion, status updates, search, and filtering. Identify possible bugs and recommend improvements."
+"Review my HelpDesk MERN ticket management functionality. Examine ticket creation, viewing, editing, deletion, status updates, priority management, search, filtering, backend ticket routes, MongoDB models, and ticket ownership validation. Identify bugs, security issues, and missing functionality. Explain your findings in simple language. Do not modify any files."
 
-- **How Code0 helped:**
+**How Code0 helped:**
 
-  Code0 helped review ticket management logic and suggested improvements for handling ticket operations and maintaining data consistency.
+Code0 reviewed the ticket management implementation and identified improvements related to backend validation, MongoDB queries, pagination, search and filtering, loading states, and error handling.
 
-- **Independent verification:**
+**Independent verification:**
 
-  Created, edited, updated, searched, and deleted support tickets. Checked the stored ticket records in MongoDB Compass.
+Reviewed the ticket routes, MongoDB ticket model, and frontend dashboard. Compared the findings with the existing CRUD operations and ticket ownership checks.
 
-- **Outcome:**
+**Outcome:**
 
-  Verified the main ticket management workflow and improved understanding of CRUD operations and MongoDB integration.
+Confirmed the implementation of ticket CRUD operations and ownership checks, and identified improvements for validation, reliability, and scalability.
 
 ### Summary of Code0 Usage
 
-Code0 was used as a development assistant for reviewing code, identifying potential issues, and suggesting improvements. The suggested changes were reviewed, and the application's functionality was independently tested before accepting them.
+Code0 helped review three major areas of the HelpDesk application: backend authentication, frontend integration, and ticket management. Its suggestions helped identify potential issues and areas for improvement.
+
+All three reviews were performed without automatically modifying project files. The findings were examined against the existing source code before deciding on further improvements.
 
 ## Limitations and Future Improvements
 
